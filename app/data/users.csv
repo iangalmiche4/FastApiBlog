@@ -1,0 +1,9 @@
+﻿id,email,username,first_name,last_name,is_active,created_at
+1,alice.johnson@example.com,alice_j,Alice,Johnson,TRUE,2024-01-15 10:30:00
+2,bob.smith@example.com,bob_smith,Bob,Smith,TRUE,2024-01-20 14:22:00
+3,carol.brown@example.com,carol_b,Carol,Brown,FALSE,2024-02-01 09:15:00
+4,david.wilson@example.com,david_w,David,Wilson,TRUE,2024-02-10 16:45:00
+5,emma.davis@example.com,emma_d,Emma,Davis,TRUE,2024-02-15 11:20:00
+6,frank.miller@example.com,frank_m,Frank,Miller,TRUE,2024-03-01 13:10:00
+7,grace.taylor@example.com,grace_t,Grace,Taylor,FALSE,2024-03-05 08:35:00
+8,henry.anderson@example.com,henry_a,Henry,Anderson,TRUE,2024-03-12 15:50:00
